@@ -12,9 +12,9 @@
 
 ## 🎥 Project Demo
 
+[![Playground Game Demo](https://img.youtube.com/vi/7y50tzKt_no/0.jpg)](https://www.youtube.com/watch?v=7y50tzKt_no)
 
-
-
+[▶ Watch Full Gameplay Demonstration](https://www.youtube.com/watch?v=7y50tzKt_no)
 
 ## 📌 About the Project
 
